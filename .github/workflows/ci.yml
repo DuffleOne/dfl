@@ -45,7 +45,7 @@ jobs:
       # v0.49.0, which only reads up to v4, so every stdlib import fails
       # typecheck. v2.14.0 vendors x/tools v0.50.0 and reads v5. The Go the
       # binary was built with (1.27.0 for both) isn't what decides it.
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v2.14.0
           working-directory: ${{ matrix.module }}
